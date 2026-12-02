@@ -6,10 +6,10 @@
 
 <div align="center">
 
-[![Latest Release](https://img.shields.io/github/v/release/khachonsakkajorn-rgb/kairopro-releases?style=for-the-badge&color=5DF591&labelColor=0B0F17&label=KairoPro%20Latest)](https://github.com/khachonsakkajorn-rgb/kairopro-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/khachonsakkajorn-rgb/kairopro-releases/total?style=for-the-badge&color=38BDF8&labelColor=0B0F17&label=Total%20Downloads)](https://github.com/khachonsakkajorn-rgb/kairopro-releases/releases)
-[![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Android-111827?style=for-the-badge&labelColor=0B0F17)](https://github.com/khachonsakkajorn-rgb/kairopro-releases/releases/latest)
-[![Security](https://img.shields.io/badge/Privacy-100%25%20On--Device-00C853?style=for-the-badge&labelColor=0B0F17)](https://github.com/khachonsakkajorn-rgb/kairopro-releases/blob/main/SECURITY_AND_SIGNING_GUIDE.md)
+[![Latest Release](https://img.shields.io/github/v/release/mrkajorn/kairopro-releases?style=for-the-badge&color=5DF591&labelColor=0B0F17&label=KairoPro%20Latest)](https://github.com/mrkajorn/kairopro-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/mrkajorn/kairopro-releases/total?style=for-the-badge&color=38BDF8&labelColor=0B0F17&label=Total%20Downloads)](https://github.com/mrkajorn/kairopro-releases/releases)
+[![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Android-111827?style=for-the-badge&labelColor=0B0F17)](https://github.com/mrkajorn/kairopro-releases/releases/latest)
+[![Security](https://img.shields.io/badge/Privacy-100%25%20On--Device-00C853?style=for-the-badge&labelColor=0B0F17)](https://github.com/mrkajorn/kairopro-releases/blob/main/SECURITY_AND_SIGNING_GUIDE.md)
 
 </div>
 
@@ -22,16 +22,16 @@
 
 ---
 
-### โครงการหลัก — [KairoPro](https://github.com/khachonsakkajorn-rgb/kairopro-releases)
+### โครงการหลัก — [KairoPro](https://github.com/mrkajorn/kairopro-releases)
 
 > **Real-Time Multi-Market & AI Wealth Terminal (`© Mr.KAJORN`)**  
 > รวมตลาดการเงินโลก **12,690+ สินทรัพย์** (หุ้นสหรัฐฯ + ADR, ETF โลก, หุ้นไทย & DR, ทองคำ-แร่ธาตุ-พลังงาน-เกษตร, คริปโต 24/7 และฟอเร็กซ์ 61 คู่เงิน) ไว้ในแอปเดียว พร้อมกราฟแท่งเทียน OHLC ระดับ TradingView, **Magic Chart**, ระบบล็อกแผนเทรด AI และสแกนสลิปพอร์ตบนเครื่อง 100%
 
 | แพลตฟอร์ม | ตัวติดตั้งอย่างเป็นทางการ | ลิงก์ดาวน์โหลด |
 | :--- | :--- | :--- |
-| **Windows (64-bit)** | NSIS Installer (`asInvoker`) | [ดาวน์โหลด Windows (`.exe`)](https://github.com/khachonsakkajorn-rgb/kairopro-releases/releases/latest) |
-| **macOS (Apple Silicon & Intel)** | Universal DMG | [ดาวน์โหลด macOS (`.dmg`)](https://github.com/khachonsakkajorn-rgb/kairopro-releases/releases/latest) |
-| **Android (มือถือ & แท็บเล็ต)** | Signed APK | [ดาวน์โหลด Android (`.apk`)](https://github.com/khachonsakkajorn-rgb/kairopro-releases/releases/latest) |
+| **Windows (64-bit)** | NSIS Installer (`asInvoker`) | [ดาวน์โหลด Windows (`.exe`)](https://github.com/mrkajorn/kairopro-releases/releases/latest) |
+| **macOS (Apple Silicon & Intel)** | Universal DMG | [ดาวน์โหลด macOS (`.dmg`)](https://github.com/mrkajorn/kairopro-releases/releases/latest) |
+| **Android (มือถือ & แท็บเล็ต)** | Signed APK | [ดาวน์โหลด Android (`.apk`)](https://github.com/mrkajorn/kairopro-releases/releases/latest) |
 
 ---
 
